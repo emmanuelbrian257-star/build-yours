@@ -87,7 +87,7 @@ const Presentation = () => {
           details?.map((items, index) => (
             <section
               ref={(el) => (cardContainer.current[index] = el)}
-              className="lg:flex w-screen h-screen   "
+              className="flex lg:flex-row sxs:flex-col w-screen h-screen   "
             >
               <div className="flex-1 sxs:h-1/2 lg:h-full overflow-y-auto overflow-x-hidden px-10 flex flex-col  items-center">
                 <div className="space-y-10">
@@ -114,7 +114,7 @@ const Presentation = () => {
               </div>
               <div
                 ref={(el) => (imageContainer.current[index] = el)}
-                className="relative flex-1 lg:h-full sxs:h-1/2"
+                className="relative flex-1 lg:h-full sxs:h-1/2 sxs:order-first"
               >
                 {items?.image?.map((img) => (
                   <section
