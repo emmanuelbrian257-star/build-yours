@@ -88,7 +88,7 @@ const DefaultPage = () => {
         duration: 5,
         scrollTrigger: {
           trigger: section.current,
-          start: "top 85%",
+          start: "top center",
           end: "bottom top",
           scrub: 1,
         },
